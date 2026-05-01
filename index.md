@@ -20,6 +20,6 @@ Your files never leave your device.
 ## Links
 
 - [Privacy Policy](privacy-policy)
-- Support: **support@example.com** _(replace with your real email)_
+- Support: **support@pdftoword.com**
 
 _Thanks for trying the app._

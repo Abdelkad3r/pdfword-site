@@ -70,4 +70,4 @@ If we change this policy, we will update the date above and post the new version
 
 ## 11. Contact
 
-Questions about this policy: **support@example.com** _(replace this with your real support address before publishing.)_
+Questions about this policy: **support@pdftoword.com**
